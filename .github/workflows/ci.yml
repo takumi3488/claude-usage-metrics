@@ -15,5 +15,5 @@ jobs:
         uses: actions-rust-lang/setup-rust-toolchain@166cdcfd11aee3cb47222f9ddb555ce30ddb9659 # v1
 
       - name: Run tests
-        uses: takumi3488/mygha/rust/test@30f8db06989589b07906f7ee470918823b6b87a4 # main
+        uses: takumi3488/mygha/rust/test@aa12a94f27e8fc43b58415976e80470bc5eeb467 # main
 
